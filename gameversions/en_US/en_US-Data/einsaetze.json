@@ -76754,5 +76754,44 @@
     "mission_categories": [
       "police"
     ]
+  },
+  {
+    "id": "1193",
+    "name": "Stranded Paddleboarder in Offshore Wind",
+    "place": "",
+    "place_array": [],
+    "average_credits": 1700,
+    "generated_by": "",
+    "icons": [
+      "/images/zoom_gruen.png",
+      "/images/zoom_gelb.png",
+      "/images/zoom_rot.png"
+    ],
+    "requirements": {
+      "coastal_boat": 1,
+      "coastal_helicopter": 2
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "coastal_rescue_missions",
+      "vehicle_groups": [
+        "ocean_missions"
+      ],
+      "uses_custom_spawn_area": true,
+      "handoff_possible_via_building_types": [
+        23
+      ]
+    },
+    "prerequisites": {
+      "main_building": 23,
+      "coastal_rescue_count": 1,
+      "coastal_helicopter_count": 2
+    },
+    "overlay_index": null,
+    "base_mission_id": 1193,
+    "additive_overlays": "",
+    "mission_categories": [
+      "coastal_rescue_ocean"
+    ]
   }
 ]

@@ -76574,6 +76574,102 @@
     ]
   },
   {
+    "id": "1188",
+    "name": "Organized Cargo Theft Investigation",
+    "place": "",
+    "place_array": [],
+    "average_credits": 2750,
+    "generated_by": "",
+    "icons": [
+      "/images/zoom_gruen.png",
+      "/images/zoom_gelb.png",
+      "/images/zoom_rot.png"
+    ],
+    "requirements": {
+      "crime_scene_unit": 1,
+      "police_cars": 1
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "police_station_missions"
+    },
+    "prerequisites": {
+      "main_building": 5,
+      "police_stations": 1,
+      "criminal_investigation_count": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 1188,
+    "additive_overlays": "",
+    "mission_categories": [
+      "police"
+    ]
+  },
+  {
+    "id": "1189",
+    "name": "Buried Evidence Discovered",
+    "place": "",
+    "place_array": [],
+    "average_credits": 1500,
+    "generated_by": "",
+    "icons": [
+      "/images/zoom_gruen.png",
+      "/images/zoom_gelb.png",
+      "/images/zoom_rot.png"
+    ],
+    "requirements": {
+      "crime_scene_unit": 1,
+      "police_cars": 1
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "police_station_missions"
+    },
+    "prerequisites": {
+      "main_building": 5,
+      "police_stations": 2,
+      "criminal_investigation_count": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 1189,
+    "additive_overlays": "",
+    "mission_categories": [
+      "police"
+    ]
+  },
+  {
+    "id": "1190",
+    "name": "Evidence Dumped Along Highway",
+    "place": "",
+    "place_array": [],
+    "average_credits": 1500,
+    "generated_by": "",
+    "icons": [
+      "/images/zoom_gruen.png",
+      "/images/zoom_gelb.png",
+      "/images/zoom_rot.png"
+    ],
+    "requirements": {
+      "crime_scene_unit": 1,
+      "police_cars": 1
+    },
+    "chances": {},
+    "additional": {
+      "filter_id": "police_station_missions"
+    },
+    "prerequisites": {
+      "main_building": 5,
+      "police_stations": 2,
+      "criminal_investigation_count": 1
+    },
+    "overlay_index": null,
+    "base_mission_id": 1190,
+    "additive_overlays": "",
+    "mission_categories": [
+      "police"
+    ]
+  },
+  {
     "id": "1191",
     "name": "Dryer vent fire in laundromat",
     "place": "",
